@@ -1,0 +1,15 @@
+date,energy_kwh,anomaly_status
+2026-11-01,120,Normal
+2026-11-02,125,Normal
+2026-11-03,118,Anomaly
+2026-11-04,130,Anomaly
+2026-11-05,122,Normal
+2026-11-06,128,Normal
+2026-11-07,124,Normal
+2026-11-08,119,Normal
+2026-11-09,126,Normal
+2026-11-10,123,Normal
+2026-11-11,121,Normal
+2026-11-12,127,Normal
+2026-11-13,260,Anomaly
+2026-11-14,125,Normal

@@ -1,0 +1,17 @@
+
+FACILITY INTELLIGENCE REPORT
+Generated On: 2026-12-12 11:51:56.783440
+
+Total Energy: 1868.00 kWh
+Average Energy: 133.43 kWh
+Maximum Energy: 260.00 kWh
+Minimum Energy: 118.00 kWh
+
+Estimated Cost: Rs. 14944.00
+Potential 10% Savings: Rs. 1494.40
+
+RECOMMENDATIONS
+1. Switch off unused equipment.
+2. Monitor high-energy equipment.
+3. Schedule equipment usage efficiently.
+4. Use energy-efficient lighting.

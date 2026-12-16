@@ -1,0 +1,9 @@
+timestamp,person_id,access_location,access_status,visitor_type,security_alert
+2026-12-01 09:00,P001,Main Gate,Authorized,Employee,Safe
+2026-12-01 09:15,P002,Server Room,Unauthorized,Visitor,HIGH
+2026-12-01 09:30,P003,Main Gate,Authorized,Employee,Safe
+2026-12-01 10:00,P004,Restricted Area,Unauthorized,Visitor,HIGH
+2026-12-01 10:15,P005,Office Floor,Authorized,Employee,Safe
+2026-12-01 10:30,P006,Server Room,Authorized,Admin,Safe
+2026-12-01 11:00,P007,Restricted Area,Unauthorized,Visitor,HIGH
+2026-12-01 11:30,P008,Office Floor,Authorized,Employee,Safe
